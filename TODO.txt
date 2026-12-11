@@ -1,0 +1,22 @@
+multiple randomized hints throughout the map -[X]
+
+Hints can be collected in a menu -[X]
+
+players must piece together what happened -[X]
+
+players can question the passengers onboard, this uses the gemini API, where the players can interrogate the AI, depending on their stats, 
+the AI will be harder/easier to give information to peice together the puzzle -[X]
+
+once enough information has been gathered, the player can build a case against them-[X]
+
+The game will evaluate the quality of their case and the severity of the crime, then it could be put into multiple different categories, determining the verdict.-[X] 
+
+The player has limited time, as the antagonist is actively trying to hack the ship they are in.-[X]
+
+The game will be programmed in RenPY for simplicity, also because the IT guys wont let us download unity on the school computers :/ 
+
+
+Elements:
+
+Map -[X]
+Character design
